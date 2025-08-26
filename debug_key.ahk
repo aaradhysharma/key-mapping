@@ -1,7 +1,8 @@
-#Persistent
+#SingleInstance Force
+#InstallKeybdHook
 
-KeyHistory 100
+MsgBox("Press your AI/Copilot key, then press F5 to show Key History.")
 
-return
-
-F5::KeyHistory  ; Press F5 to show key history
+F5:: {
+	KeyHistory()
+}
